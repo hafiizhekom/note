@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "63df0d412d11113a",
+        "id": "0f762f0c9ac6ac4f",
         "type": "tabs",
         "children": [
           {
-            "id": "91d868a0cd06591e",
+            "id": "6a285fd20a3e2adb",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -37,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -186,15 +188,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "91d868a0cd06591e",
+  "active": "6a285fd20a3e2adb",
   "lastOpenFiles": [
+    "Blockchain/SD-Block - POW - Consensus Mechanism-261124-155015.pdf",
+    "Blockchain/Block-POW-Consensus-Mechanism.md",
+    "Blockchain/Blockchain Basic.md",
+    "Laravel/Command Artisan Laravel.md",
+    "Laravel",
+    "GIT/CI",
     "GIT/Git BranchiIng Strategi & Deployment Workflow.md",
     "GIT/Commit Message and Merge.md",
     "GIT/CICD Deployment Workflow with GitHub Actions.md",
     "GIT/Commit Message and Mergesadasd.md",
     "Testing.md",
     "Untitled.base",
-    "Untitled",
     "readme.md",
     "apasih.canvas",
     "Untitled.md",
