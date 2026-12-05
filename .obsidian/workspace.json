@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GIT/Git BranchiIng Strategi & Deployment Workflow.md",
+                "file": "Telegram/Telegram Bot Setup.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Git BranchiIng Strategi & Deployment Workflow"
+              "title": "Telegram Bot Setup"
             }
           }
         ]
@@ -156,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "GIT/Git BranchiIng Strategi & Deployment Workflow.md",
+                "file": "Telegram/Telegram Bot Setup.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -183,13 +183,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "6a285fd20a3e2adb",
+  "active": "680611fac0476b85",
   "lastOpenFiles": [
+    "Untitled.md",
+    "Telegram/Telegram Bot Setup.md",
+    "Telegram",
+    "GIT/Git BranchiIng Strategi & Deployment Workflow.md",
     "GIT/Commit Message and Merge.md",
     "GIT/CICD Deployment Workflow with GitHub Actions.md",
     "Server/Backup SQL Manual.md",
     "Server/Migrasi Server (Dockerized & Github Action).md",
-    "Untitled.md",
     "Server",
     "Blockchain/SD-Block - POW - Consensus Mechanism-261124-155015.pdf",
     "Blockchain/Block-POW-Consensus-Mechanism.md",
@@ -197,7 +200,6 @@
     "Laravel/Command Artisan Laravel.md",
     "Laravel",
     "GIT/CI",
-    "GIT/Git BranchiIng Strategi & Deployment Workflow.md",
     "GIT/Commit Message and Mergesadasd.md",
     "Testing.md",
     "Untitled.base",
