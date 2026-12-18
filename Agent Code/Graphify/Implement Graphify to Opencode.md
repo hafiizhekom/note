@@ -169,7 +169,7 @@ cat << 'EOF' >> ~/.config/opencode/AGENTS.md
 ## Graphify
 - If `graphify-out/` exists in the current project, use Graphify MCP tools (`query_graph`, `get_neighbors`, `affected`, `shortest_path`) or inspect `graphify-out/GRAPH_REPORT.md` first before running broad file searches or reading many raw source files.
 - Open only the specific source files identified by Graphify as relevant to the task.
-- **Update rule:** Always default to `graphify . --code-only` (AST only, zero LLM cost). Never run full/semantic extraction (without `--code-only`) unless explicitly requested. After major structural changes (adding/deleting/renaming files or large refactors), ask briefly before running an update: *"Perubahan strukturnya cukup besar — mau update `graphify-out/` sekarang (`--code-only`)?"*
+- **Update rule:** Always default to `graphify <path> --code-only` (AST only, zero LLM cost) diikuti `graphify cluster-only <path>` untuk menghasilkan `GRAPH_REPORT.md` (default `<path>` = `.` jika tidak ditentukan). Never run full/semantic extraction (without `--code-only`) unless explicitly requested. After major structural changes (adding/deleting/renaming files or large refactors), ask briefly before running an update: *"Perubahan strukturnya cukup besar — mau update `graphify-out/` sekarang (`--code-only`)?"*
 EOF
 ```
 
@@ -188,10 +188,11 @@ description: Rebuild/update graphify-out/ untuk project aktif (default --code-on
 ---
 Jalankan update Graphify di root project aktif.
 
-- Mode: gunakan `$ARGUMENTS` jika diberikan:
-  - kosong atau `code`: jalankan `graphify . --code-only` (default, AST only, 0 token LLM).
-  - `full`: jalankan `GRAPHIFY_BACKEND=openai graphify .` (tanpa `--code-only`, termasuk dokumen non-kode/semantik via LLM) hanya jika memang diminta.
-- Jika `graphify-out/` belum ada, beri tahu bahwa ini build awal.
+- **Target path:** ambil path dari argumen jika diberikan; jika tidak diberikan, gunakan `.` (root project aktif).
+- **Mode:** gunakan `$ARGUMENTS` jika diberikan:
+  - kosong atau `code`: jalankan `graphify <target> --code-only` (default, AST only, 0 token LLM), lalu lanjutkan dengan `graphify cluster-only <target>` untuk menghasilkan `GRAPH_REPORT.md`.
+  - `full`: jalankan `GRAPHIFY_BACKEND=openai graphify <target>` (tanpa `--code-only`, termasuk dokumen non-kode/semantik via LLM) hanya jika memang diminta.
+- Jika `<target>/graphify-out/` belum ada, beri tahu bahwa ini build awal.
 - Setelah selesai, laporkan secara singkat jumlah file/node atau status keberhasilan update.
 EOF
 ```
